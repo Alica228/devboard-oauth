@@ -10,12 +10,12 @@ pikabu.ru##.story__user
 pikabu.ru##.gamification-btn
 pikabu.ru##.story-block_type_fundraising
 pikabu.ru##.sidebar-public-ratings
-! pikabu.ru##div[data-v-app]
 ! pikabu.ru##.section-group
 pikabu.ru##.comstories-section
 pikabu.ru##.app-b__host--FMx1pzh8
 pikabu.ru###try-neuro
 pikabu.ru##.b-page-story__bf-comments > .section-group
+pikabu.ru##[data-v-app]:has(> .app-c__host--tajEEk8T)
 
 ! 21 апр. 2025 г. https://www.youtube.com
 youtube.com##.ytp-ce-element
