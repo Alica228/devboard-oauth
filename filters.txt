@@ -18,7 +18,7 @@ pikabu.ru##.b-page-story__bf-comments > .section-group
 ! pikabu.ru##[data-v-app]:has(> .app-c__host--tajEEk8T)
 ! pikabu.ru##[data-v-app]:has(> .app__host--xBSrNWuC)
 pikabu.ru##.promo-banner
-pikabu.ru##.header
+pikabu.ru##.header__main
 pikabu.ru##.header-tab-list
 pikabu.ru##.ny27-countdown
 pikabu.ru##.story__author-header
