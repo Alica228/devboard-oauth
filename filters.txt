@@ -27,6 +27,7 @@ pikabu.ru##.story__after-author-panel
 pikabu.ru##.story__dots
 pikabu.ru##.m-h-4
 pikabu.ru##.story__community_after-author-panel
+pikabu.ru##.stories-feed__spinner-before
 
 ! 21 апр. 2025 г. https://www.youtube.com
 youtube.com##.ytp-ce-element
