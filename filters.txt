@@ -22,6 +22,8 @@ pikabu.ru##.header
 pikabu.ru##.header-tab-list
 pikabu.ru##.ny27-countdown
 pikabu.ru##.story__author-header
+pikabu.ru##.story__after-author-panel
+pikabu.ru##.dots-menu story__dots
 
 ! 21 апр. 2025 г. https://www.youtube.com
 youtube.com##.ytp-ce-element
