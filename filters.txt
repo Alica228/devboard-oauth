@@ -31,6 +31,7 @@ pikabu.ru##.stories-feed__spinner-before
 pikabu.ru##.ModalContainer__content--X9QyqQza
 pikabu.ru##.tabbar
 pikabu.ru##.page-story__answer
+pikabu.ru##.comment__user-badge
 
 ! 21 апр. 2025 г. https://www.youtube.com
 youtube.com##.ytp-ce-element
