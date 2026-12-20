@@ -34,9 +34,9 @@ pikabu.ru##.tabbar
 pikabu.ru##.page-story__answer
 pikabu.ru##.comment__user-badge
 pikabu.ru##.story-add-comment
-pikabu.ru##.pkb-player-btn__host--TcHWOTXb
-pikabu.ru##.pkb-player-btn__host_s--XXVaUahc
-pikabu.ru##.pkb-player-settings__trigger--GRndZi42
+pikabu.ru##.pkb-player-controls__controls--gCnkyPYe > a:nth-of-type(1)
+pikabu.ru##.pkb-player-controls__controls--gCnkyPYe > button:nth-of-type(2)
+pikabu.ru##.pkb-player-controls__controls--gCnkyPYe > div:nth-of-type(3)
 
 ! 21 апр. 2025 г. https://www.youtube.com
 youtube.com##.ytp-ce-element
