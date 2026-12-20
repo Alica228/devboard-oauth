@@ -33,6 +33,10 @@ pikabu.ru##.ModalContainer__content--X9QyqQza
 pikabu.ru##.tabbar
 pikabu.ru##.page-story__answer
 pikabu.ru##.comment__user-badge
+pikabu.ru##.story-add-comment
+pikabu.ru##.pkb-player-btn__host--TcHWOTXb
+pikabu.ru##.pkb-player-btn__host_s--XXVaUahc
+pikabu.ru##.pkb-player-settings__trigger--GRndZi42
 
 ! 21 апр. 2025 г. https://www.youtube.com
 youtube.com##.ytp-ce-element
